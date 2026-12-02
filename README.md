@@ -1,2 +1,2 @@
 # xdoj
-some oj codes
+XDU oj codes
